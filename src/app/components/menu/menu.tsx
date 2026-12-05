@@ -12,7 +12,7 @@ import { SiteMenuItemButton } from "@/app/types";
 
 const menuItens: SiteMenuItemButton[] = [
   {
-    title: "Ínicio",
+    title: "Início",
     color: "warning",
     size: "large",
     variant: "text",
@@ -108,55 +108,15 @@ export default function MenuComponent() {
 
           <Box sx={{ flexGrow: 1 }} />
 
-          {/* Dock de Navegação Estilo Terminal */}
-          <Box
-            sx={{
-              display: { xs: "none", md: "flex" },
-              alignItems: "center",
-              gap: 1,
-              p: 0.6,
-              backgroundColor: "#0b0e17",
-              border: "1px solid #262c3d",
-              borderRadius: "6px",
-            }}
-          >
-            {menuItens.map((value, idx) => (
+          <Box sx={{ display: { xs: "none", md: "flex" } }}>
+            {menuItens.map((value) => (
               <Button
                 key={value.hash}
                 size={value.size}
                 color={value.color}
                 variant={value.variant}
                 href={value.hash}
-                sx={{
-                  fontFamily: "monospace",
-                  fontWeight: 700,
-                  fontSize: "0.8rem",
-                  letterSpacing: "0.05em",
-                  color: "#f4f5f8",
-                  px: 1.8,
-                  py: 0.6,
-                  borderRadius: "4px",
-                  border: "1px solid transparent",
-                  "&:hover": {
-                    backgroundColor: "#151924",
-                    color: "#00e1ff",
-                    borderColor: "#00e1ff",
-                  },
-                  "&::before": {
-                    display: "none !important",
-                  },
-                }}
               >
-                <Box
-                  component="span"
-                  sx={{
-                    color: "#ffc409",
-                    mr: 0.75,
-                    fontSize: "0.72rem",
-                  }}
-                >
-                  {`0${idx + 1}.`}
-                </Box>
                 {value.title}
               </Button>
             ))}
