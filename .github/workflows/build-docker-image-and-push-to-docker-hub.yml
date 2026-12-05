@@ -1,6 +1,5 @@
 name: Build Docker Image and Push to Docker Hub
 on:
-  workflow_dispatch:
   push:
     branches: [ "main" ]
 jobs:
