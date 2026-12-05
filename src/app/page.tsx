@@ -12,6 +12,7 @@ import HeaderHelloComponent from "./components/header-hello/header-hello";
 import SectionProjects from "@/app/components/section-projects/SectionProjects";
 import SectionAboutme from "@/app/components/section-aboutme/SectionAboutme";
 import Background from "@/app/components/background/background";
+import FooterMenu from "@/app/components/footer-menu/FooterMenu";
 
 const darkTheme = createTheme({
   palette: {
@@ -30,6 +31,7 @@ export default function Home() {
           <SectionProjects />
           <SectionAboutme />
         </Box>
+        <FooterMenu />
       </ThemeProvider>
     </>
   );

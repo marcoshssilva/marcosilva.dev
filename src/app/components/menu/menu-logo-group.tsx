@@ -44,8 +44,7 @@ export default function MenuLogoGroup() {
           height={14}
         />
         <Image
-          id={"menu-globe"}
-          className={"inline-block"}
+          className={"menu-globe inline-block"}
           src={"/images/logo/globo-language-pink.png"}
           alt={"globe"}
           width={14}

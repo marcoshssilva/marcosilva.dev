@@ -28,3 +28,13 @@ export type ProjectData = {
     tags: string[],
     links: { icon: string, href: string }[],
 }
+
+export type FooterNavLinkItem = {
+    label: string,
+    href: string,
+}
+
+export type FooterRepoLinkItem = {
+    title: string,
+    href: string,
+}

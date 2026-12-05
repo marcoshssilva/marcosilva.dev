@@ -187,11 +187,11 @@ body {
   margin-bottom: 1rem;
 }
 
-#menu-globe {
+.menu-globe {
   transition: transform 0.5s ease;
 }
 
-.menu-header-logo:hover #menu-globe {
+.menu-header-logo:hover .menu-globe {
   transform: rotate(360deg);
 }
 
