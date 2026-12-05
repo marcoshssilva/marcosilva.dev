@@ -25,10 +25,10 @@ export default function Home() {
   return (
     <>
       <ThemeProvider theme={darkTheme}>
-        <Background />
         <MenuComponent />
-        <HeaderHelloComponent />
-        <Box component={'article'}>
+        <Box component="article" className="portfolio-article">
+          <Background />
+          <HeaderHelloComponent />
           <SectionProjects />
           <SectionAboutme />
           <HeaderContactMe />

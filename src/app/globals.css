@@ -174,7 +174,26 @@ body {
   margin: 0;
   background: linear-gradient(to bottom, transparent, rgb(var(--background-end-rgb))) rgb(var(--background-start-rgb));
   min-height: 100vh !important;
-  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+.portfolio-article {
+  position: relative;
+  isolation: isolate;
+}
+
+.article-background {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.article-background-sticky {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  overflow: hidden;
 }
 
 .menu-box {

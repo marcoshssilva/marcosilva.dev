@@ -42,7 +42,7 @@ export default function HeaderHelloComponent() {
             textAlign: { xs: 'center', md: 'left' },
             textShadow: '2px 2px 4px rgba(0, 0, 0, 0.35)',
           }}>
-            {'\"'}As pessoas não sabem o que querem, até mostrarmos a elas.{'\"'} <br/>
+            {'\"'}As pessoas não sabem o que querem, até mostrarmos a elas.{'\"'}<br />
             &nbsp; - Steve Jobs
           </Typography>
           <Divider sx={{ marginY: '1.5rem', width: { md: '33%' } }} color={'ffc409'}></Divider>
