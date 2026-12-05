@@ -53,7 +53,6 @@ export default function FooterMenu() {
       id="footer-menu"
       sx={{
         width: "100%",
-        mt: 8,
         backgroundColor: "#181d2c",
         backgroundImage: "linear-gradient(180deg, #181d2c 0%, #111520 100%)",
         borderTop: "1px solid #2b3248",

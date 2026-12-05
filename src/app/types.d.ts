@@ -38,3 +38,27 @@ export type FooterRepoLinkItem = {
     title: string,
     href: string,
 }
+
+export type PixelActivity =
+    | "coding"
+    | "coffee"
+    | "server"
+    | "listening"
+    | "celebrating"
+    | "alert";
+
+export type PixelDevCardProps = {
+    nome?: string,
+    email?: string,
+    mensagem?: string,
+    hasError?: boolean,
+    isSuccess?: boolean,
+}
+
+export type ContactFormEventDetail = {
+    nome: string,
+    email: string,
+    mensagem: string,
+    hasError: boolean,
+    isSuccess: boolean,
+}
