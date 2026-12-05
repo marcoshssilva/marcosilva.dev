@@ -3,20 +3,20 @@ import { Box, Container, Typography } from "@mui/material";
 import FormContactMe from "@/app/components/form-contact-me/FormContactMe";
 import PixelDevCard from "@/app/components/pixel-dev-card/PixelDevCard";
 
-export default function HeaderContactMe() {
+export default function SectionContactMe() {
   return (
     <Box
       component="section"
       id="section-contact-me"
-      aria-labelledby="contact-heading"
-      className="background-contact-me"
+      aria-labelledby="section-contact-me-heading"
+      className="section-contact-me"
       sx={{ pt: { xs: 6, md: 9 }, pb: { xs: 14, md: 17 }, scrollMarginTop: "6rem" }}
     >
       <Container>
         <Typography
-          id="contact-heading"
+          id="section-contact-me-heading"
           variant="h2"
-          className="section-contactme-title"
+          className="section-contact-me-title"
           sx={{ mb: { xs: 2.5, md: 4 } }}
         >
           #Contate-me

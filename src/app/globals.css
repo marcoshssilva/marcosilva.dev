@@ -252,7 +252,7 @@ a:hover::before, .MuiButton-text:hover::before {
   );
 }
 
-.background-contact-me {
+.section-contact-me {
   background: linear-gradient(
     to bottom,
     var(--contact-background-edge) 0%,
@@ -289,7 +289,7 @@ a:hover::before, .MuiButton-text:hover::before {
 
 .section-projects-title,
 .section-aboutme-title,
-.section-contactme-title {
+.section-contact-me-title {
   color: var(--foreground-rgb);
   background: linear-gradient(45deg, var(--color-medium-tint), var(--color-white-tint));
   -webkit-background-clip: text;

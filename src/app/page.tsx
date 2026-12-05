@@ -9,7 +9,7 @@ import {
 
 import MenuComponent from "./components/menu/menu";
 import HeaderHelloComponent from "./components/header-hello/header-hello";
-import HeaderContactMe from "@/app/components/header-contact-me/header-contact-me";
+import SectionContactMe from "@/app/components/section-contact-me/SectionContactMe";
 import SectionProjects from "@/app/components/section-projects/SectionProjects";
 import SectionAboutme from "@/app/components/section-aboutme/SectionAboutme";
 import Background from "@/app/components/background/background";
@@ -31,7 +31,7 @@ export default function Home() {
           <HeaderHelloComponent />
           <SectionProjects />
           <SectionAboutme />
-          <HeaderContactMe />
+          <SectionContactMe />
         </Box>
         <FooterMenu />
       </ThemeProvider>

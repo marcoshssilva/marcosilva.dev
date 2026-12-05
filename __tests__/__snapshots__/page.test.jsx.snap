@@ -930,16 +930,16 @@ exports[`Home render component 1`] = `
       </div>
     </section>
     <section
-      aria-labelledby="contact-heading"
-      class="background-contact-me MuiBox-root css-r3p6j2"
+      aria-labelledby="section-contact-me-heading"
+      class="section-contact-me MuiBox-root css-r3p6j2"
       id="section-contact-me"
     >
       <div
         class="MuiContainer-root MuiContainer-maxWidthLg css-5c1adp-MuiContainer-root"
       >
         <h2
-          class="MuiTypography-root MuiTypography-h2 section-contactme-title css-18yz0sw-MuiTypography-root"
-          id="contact-heading"
+          class="MuiTypography-root MuiTypography-h2 section-contact-me-title css-18yz0sw-MuiTypography-root"
+          id="section-contact-me-heading"
         >
           #Contate-me
         </h2>
