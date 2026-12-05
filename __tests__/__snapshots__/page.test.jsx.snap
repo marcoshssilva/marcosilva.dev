@@ -2,39 +2,55 @@
 
 exports[`Home render component 1`] = `
 <div>
-  <div
-    class="background"
-  >
-    <img
-      alt="laptop"
-      class="block fixed bottom-0 left-0 h-auto md:w-[70%] -z-10"
-      decoding="async"
-      loading="lazy"
-      src="/images/headers/Laptop.png"
-    />
-    <img
-      alt="myself render as carton"
-      class="fixed bottom-0 right-0 h-auto w-[130vh] sm:w-[80vw] sm:translate-x-[8rem] md:w-[60vw] 2xl:w-[40vw] translate-x-[150px] md:translate-x-0 -z-10"
-      decoding="async"
-      loading="lazy"
-      src="/images/headers/me.png"
-    />
-  </div>
   <nav
-    class="MuiPaper-root MuiPaper-elevation MuiPaper-elevation4 MuiAppBar-root MuiAppBar-colorTransparent MuiAppBar-positionFixed menu-box z-10 mui-fixed css-1abk1c-MuiPaper-root-MuiAppBar-root"
+    class="MuiPaper-root MuiPaper-elevation MuiPaper-elevation4 MuiAppBar-root MuiAppBar-colorTransparent MuiAppBar-positionSticky menu-box z-10 css-xxenn3-MuiPaper-root-MuiAppBar-root"
     style="--Paper-shadow: 0px 2px 4px -1px rgba(0,0,0,0.2),0px 4px 5px 0px rgba(0,0,0,0.14),0px 1px 10px 0px rgba(0,0,0,0.12); --Paper-overlay: linear-gradient(rgba(255, 255, 255, 0.092), rgba(255, 255, 255, 0.092));"
   >
+    <div
+      class="MuiBox-root css-1r8qeh3"
+    >
+      <div
+        class="MuiBox-root css-1w71xjo"
+      >
+        <div
+          class="MuiBox-root css-a402ac"
+        />
+        <div
+          class="MuiBox-root css-1zmahj"
+        />
+        <div
+          class="MuiBox-root css-vdrvbr"
+        />
+        <span
+          class="MuiTypography-root MuiTypography-caption css-1nlj98d-MuiTypography-root"
+        >
+          NAV_SYS // MARCOSILVA.DEV
+        </span>
+      </div>
+      <div
+        class="MuiBox-root css-sgu34r"
+      >
+        <div
+          class="MuiBox-root css-gkaflh"
+        />
+        <span
+          class="MuiTypography-root MuiTypography-caption css-11ptz1b-MuiTypography-root"
+        >
+          [SESSION: ACTIVE // UTF-8]
+        </span>
+      </div>
+    </div>
     <div
       class="MuiContainer-root MuiContainer-maxWidthLg css-5c1adp-MuiContainer-root"
     >
       <div
-        class="MuiToolbar-root MuiToolbar-gutters MuiToolbar-regular items-center css-1ygil4i-MuiToolbar-root"
+        class="MuiToolbar-root MuiToolbar-gutters MuiToolbar-regular items-center css-46uzwd-MuiToolbar-root"
       >
         <div
-          class="MuiBox-root css-1ebprri"
+          class="MuiBox-root css-pb69ky"
         >
           <a
-            class="MuiTypography-root MuiTypography-body1 menu-header-logo css-rizt0-MuiTypography-root"
+            class="MuiTypography-root MuiTypography-body1 menu-header-logo css-1lr89bq-MuiTypography-root"
             href="/"
           >
             <img
@@ -42,52 +58,51 @@ exports[`Home render component 1`] = `
               class="inline-block"
               data-nimg="1"
               decoding="async"
-              height="37.78"
+              height="33"
               loading="lazy"
               src="/_next/image?url=%2Fimages%2Flogo%2Flogo.png&w=128&q=75"
               srcset="/_next/image?url=%2Fimages%2Flogo%2Flogo.png&w=64&q=75 1x, /_next/image?url=%2Fimages%2Flogo%2Flogo.png&w=128&q=75 2x"
               style="color: transparent;"
-              width="62"
+              width="54"
             />
             <div
-              class="MuiBox-root css-0"
+              class="MuiBox-root css-13b65n"
             >
               <img
                 alt="MarcoSilva"
                 class="inline-block"
                 data-nimg="1"
                 decoding="async"
-                height="14.3"
+                height="14"
                 loading="lazy"
                 src="/_next/image?url=%2Fimages%2Flogo%2FMarcoSilva.png&w=256&q=75"
                 srcset="/_next/image?url=%2Fimages%2Flogo%2FMarcoSilva.png&w=128&q=75 1x, /_next/image?url=%2Fimages%2Flogo%2FMarcoSilva.png&w=256&q=75 2x"
                 style="color: transparent;"
-                width="115"
+                width="110"
               />
               <img
                 alt="globe"
-                class="inline-block"
+                class="menu-globe inline-block"
                 data-nimg="1"
                 decoding="async"
-                height="14.3"
-                id="menu-globe"
+                height="14"
                 loading="lazy"
                 src="/_next/image?url=%2Fimages%2Flogo%2Fglobo-language-pink.png&w=32&q=75"
                 srcset="/_next/image?url=%2Fimages%2Flogo%2Fglobo-language-pink.png&w=32&q=75 1x"
                 style="color: transparent;"
-                width="14.3"
+                width="14"
               />
               <img
                 alt="DEV"
                 class="inline-block"
                 data-nimg="1"
                 decoding="async"
-                height="14.3"
+                height="14"
                 loading="lazy"
                 src="/_next/image?url=%2Fimages%2Flogo%2FDEV.png&w=96&q=75"
                 srcset="/_next/image?url=%2Fimages%2Flogo%2FDEV.png&w=48&q=75 1x, /_next/image?url=%2Fimages%2Flogo%2FDEV.png&w=96&q=75 2x"
                 style="color: transparent;"
-                width="36"
+                width="34"
               />
             </div>
           </a>
@@ -103,7 +118,7 @@ exports[`Home render component 1`] = `
             href="/#header-hello"
             tabindex="0"
           >
-            Ínicio
+            Início
           </a>
           <a
             class="MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-sizeLarge MuiButton-colorWarning css-niffyi-MuiButtonBase-root-MuiButton-root"
@@ -126,106 +141,128 @@ exports[`Home render component 1`] = `
         <div
           class="MuiBox-root css-rntpfg"
         >
-          <button
-            class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeLarge MuiButton-colorWarning css-14znjsc-MuiButtonBase-root-MuiButton-root"
+          <a
+            class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeLarge MuiButton-colorWarning css-appiis-MuiButtonBase-root-MuiButton-root"
+            href="#section-contact-me"
             tabindex="0"
-            type="button"
           >
             Fale Comigo
-          </button>
-        </div>
-      </div>
-    </div>
-  </nav>
-  <header
-    class="relative box-section background-header-hello MuiBox-root css-0"
-    id="header-hello"
-  >
-    <div
-      class="MuiContainer-root MuiContainer-maxWidthLg lg:pt-0 min-h-screen grid grid-cols-1 md:grid-cols-12 gap-5 pt-[97px] css-5c1adp-MuiContainer-root"
-    >
-      <div
-        class="absolute top-1/2 -translate-y-1/2 p-3 MuiBox-root css-0"
-      >
-        <h1
-          class="MuiTypography-root MuiTypography-h1 css-w18mu-MuiTypography-root"
-        >
-          Bem-vindo(a) ao meu portifólio
-        </h1>
-        <img
-          alt="DEV"
-          class="my-0 mx-auto lg:mx-0"
-          data-nimg="1"
-          decoding="async"
-          height="178"
-          loading="lazy"
-          src="/_next/image?url=%2Fimages%2Fheaders%2FTitle.png&w=1920&q=75"
-          srcset="/_next/image?url=%2Fimages%2Fheaders%2FTitle.png&w=750&q=75 1x, /_next/image?url=%2Fimages%2Fheaders%2FTitle.png&w=1920&q=75 2x"
-          style="color: transparent; padding-top: 1.2rem; padding-bottom: 0.1rem;"
-          width="720"
-        />
-        <h1
-          class="MuiTypography-root MuiTypography-h1 css-ceyije-MuiTypography-root"
-        >
-          Desenvolvedor de Software
-        </h1>
-        <p
-          class="MuiTypography-root MuiTypography-body1 css-vucwgi-MuiTypography-root"
-        >
-          "
-          As pessoas não sabem o que querem, até mostrarmos a elas.
-          "
-           
-          <br />
-            - Steve Jobs
-        </p>
-        <hr
-          class="MuiDivider-root MuiDivider-fullWidth css-1wm0ltw-MuiDivider-root"
-          color="ffc409"
-        />
-        <div
-          class="flex gap-4 flex-col md:flex-row md:w-[60%] MuiBox-root css-0"
-        >
-          <button
-            class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorInherit css-1l6bad7-MuiButtonBase-root-MuiButton-root"
-            tabindex="0"
-            type="button"
-          >
-            <span
-              style="text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.35);"
-            >
-              Diga-me olá
-            </span>
-          </button>
-          <a
-            class="MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorInherit css-8ul3yq-MuiButtonBase-root-MuiButton-root"
-            href="/#section-projects"
-            tabindex="0"
-          >
-            <span
-              style="text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.35);"
-            >
-              Meus projetos
-            </span>
-            <svg
-              aria-hidden="true"
-              class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1umw9bq-MuiSvgIcon-root"
-              data-testid="CallMadeOutlinedIcon"
-              focusable="false"
-              viewBox="0 0 24 24"
-            >
-              <path
-                d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"
-              />
-            </svg>
           </a>
         </div>
       </div>
     </div>
-  </header>
+  </nav>
   <article
-    class="MuiBox-root css-0"
+    class="portfolio-article MuiBox-root css-0"
   >
+    <div
+      aria-hidden="true"
+      class="article-background"
+    >
+      <div
+        class="article-background-sticky"
+      >
+        <img
+          alt=""
+          class="block absolute bottom-0 left-0 h-auto md:w-[70%]"
+          decoding="async"
+          loading="lazy"
+          src="/images/headers/Laptop.png"
+        />
+        <img
+          alt=""
+          class="absolute bottom-0 right-0 h-auto w-[130vh] sm:w-[80vw] sm:translate-x-[8rem] md:w-[60vw] 2xl:w-[40vw] translate-x-[150px] md:translate-x-0"
+          decoding="async"
+          loading="lazy"
+          src="/images/headers/me.png"
+        />
+      </div>
+    </div>
+    <header
+      class="relative box-section background-header-hello MuiBox-root css-0"
+      id="header-hello"
+    >
+      <div
+        class="MuiContainer-root MuiContainer-maxWidthLg lg:pt-0 min-h-screen grid grid-cols-1 md:grid-cols-12 gap-5 pt-[97px] css-5c1adp-MuiContainer-root"
+      >
+        <div
+          class="absolute top-1/2 -translate-y-1/2 p-3 MuiBox-root css-0"
+        >
+          <h1
+            class="MuiTypography-root MuiTypography-h1 css-w18mu-MuiTypography-root"
+          >
+            Bem-vindo(a) ao meu portifólio
+          </h1>
+          <img
+            alt="DEV"
+            class="my-0 mx-auto lg:mx-0"
+            data-nimg="1"
+            decoding="async"
+            height="178"
+            loading="lazy"
+            src="/_next/image?url=%2Fimages%2Fheaders%2FTitle.png&w=1920&q=75"
+            srcset="/_next/image?url=%2Fimages%2Fheaders%2FTitle.png&w=750&q=75 1x, /_next/image?url=%2Fimages%2Fheaders%2FTitle.png&w=1920&q=75 2x"
+            style="color: transparent; padding-top: 1.2rem; padding-bottom: 0.1rem;"
+            width="720"
+          />
+          <h1
+            class="MuiTypography-root MuiTypography-h1 css-ceyije-MuiTypography-root"
+          >
+            Desenvolvedor de Software
+          </h1>
+          <p
+            class="MuiTypography-root MuiTypography-body1 css-vucwgi-MuiTypography-root"
+          >
+            "
+            As pessoas não sabem o que querem, até mostrarmos a elas.
+            "
+            <br />
+              - Steve Jobs
+          </p>
+          <hr
+            class="MuiDivider-root MuiDivider-fullWidth css-1wm0ltw-MuiDivider-root"
+            color="ffc409"
+          />
+          <div
+            class="flex gap-4 flex-col md:flex-row md:w-[60%] MuiBox-root css-0"
+          >
+            <button
+              class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorInherit css-1l6bad7-MuiButtonBase-root-MuiButton-root"
+              tabindex="0"
+              type="button"
+            >
+              <span
+                style="text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.35);"
+              >
+                Diga-me olá
+              </span>
+            </button>
+            <a
+              class="MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorInherit css-8ul3yq-MuiButtonBase-root-MuiButton-root"
+              href="/#section-projects"
+              tabindex="0"
+            >
+              <span
+                style="text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.35);"
+              >
+                Meus projetos
+              </span>
+              <svg
+                aria-hidden="true"
+                class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1umw9bq-MuiSvgIcon-root"
+                data-testid="CallMadeOutlinedIcon"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
     <section
       class="relative box-section background-projects MuiBox-root css-0"
       id="section-projects"
@@ -768,7 +805,7 @@ exports[`Home render component 1`] = `
                 class="MuiTypography-root MuiTypography-body1 MuiTypography-alignRight css-1cg9ty5-MuiTypography-root"
                 style="--Typography-textAlign: right;"
               >
-                6+ anos
+                8+ anos
               </p>
             </div>
             <div
@@ -892,6 +929,1558 @@ exports[`Home render component 1`] = `
         </div>
       </div>
     </section>
+    <section
+      aria-labelledby="section-contact-me-heading"
+      class="section-contact-me MuiBox-root css-r3p6j2"
+      id="section-contact-me"
+    >
+      <div
+        class="MuiContainer-root MuiContainer-maxWidthLg css-5c1adp-MuiContainer-root"
+      >
+        <h2
+          class="MuiTypography-root MuiTypography-h2 section-contact-me-title css-18yz0sw-MuiTypography-root"
+          id="section-contact-me-heading"
+        >
+          #Contate-me
+        </h2>
+        <div
+          class="grid grid-cols-1 items-stretch gap-5 lg:grid-cols-2 MuiBox-root css-0"
+        >
+          <div
+            class="flex min-w-0 MuiBox-root css-0"
+          >
+            <div
+              class="w-full min-w-0 select-none MuiBox-root css-0"
+              data-testid="pixel-dev-card"
+            >
+              <div
+                class="MuiBox-root css-11ynk71"
+              >
+                <svg
+                  aria-label="Boneco 2D Pixel Art do Marcos Henrique no Home Office"
+                  preserveAspectRatio="xMidYMid slice"
+                  role="img"
+                  shape-rendering="crispEdges"
+                  style="width: 100%; height: auto; image-rendering: pixelated; filter: saturate(0.72); display: block;"
+                  viewBox="0 0 160 112"
+                >
+                  <rect
+                    fill="#121521"
+                    height="84"
+                    width="160"
+                    x="0"
+                    y="0"
+                  />
+                  <rect
+                    fill="#171b2a"
+                    height="1"
+                    width="160"
+                    x="0"
+                    y="20"
+                  />
+                  <rect
+                    fill="#171b2a"
+                    height="1"
+                    width="160"
+                    x="0"
+                    y="42"
+                  />
+                  <rect
+                    fill="#171b2a"
+                    height="1"
+                    width="160"
+                    x="0"
+                    y="64"
+                  />
+                  <rect
+                    fill="#23283b"
+                    height="4"
+                    width="160"
+                    x="0"
+                    y="80"
+                  />
+                  <rect
+                    fill="#0c0e16"
+                    height="28"
+                    width="160"
+                    x="0"
+                    y="84"
+                  />
+                  <rect
+                    fill="#32394f"
+                    height="44"
+                    width="38"
+                    x="8"
+                    y="10"
+                  />
+                  <rect
+                    fill="#080b16"
+                    height="40"
+                    width="34"
+                    x="10"
+                    y="12"
+                  />
+                  <rect
+                    fill="#ffe875"
+                    height="5"
+                    width="5"
+                    x="34"
+                    y="16"
+                  />
+                  <rect
+                    fill="#080b16"
+                    height="3"
+                    width="2"
+                    x="33"
+                    y="16"
+                  />
+                  <rect
+                    fill="#ffffff"
+                    height="1"
+                    width="1"
+                    x="14"
+                    y="16"
+                  />
+                  <rect
+                    fill="#00e1ff"
+                    height="1"
+                    width="1"
+                    x="24"
+                    y="19"
+                  />
+                  <rect
+                    fill="#ffc409"
+                    height="1"
+                    width="1"
+                    x="18"
+                    y="25"
+                  />
+                  <rect
+                    fill="#141c33"
+                    height="18"
+                    width="8"
+                    x="11"
+                    y="34"
+                  />
+                  <rect
+                    fill="#ffd15c"
+                    height="2"
+                    width="2"
+                    x="13"
+                    y="36"
+                  />
+                  <rect
+                    fill="#ffd15c"
+                    height="2"
+                    width="2"
+                    x="13"
+                    y="40"
+                  />
+                  <rect
+                    fill="#1b2542"
+                    height="22"
+                    width="10"
+                    x="19"
+                    y="30"
+                  />
+                  <rect
+                    fill="#00e1ff"
+                    height="2"
+                    width="2"
+                    x="21"
+                    y="33"
+                  />
+                  <rect
+                    fill="#ffd15c"
+                    height="2"
+                    width="2"
+                    x="25"
+                    y="33"
+                  />
+                  <rect
+                    fill="#ffd15c"
+                    height="2"
+                    width="2"
+                    x="21"
+                    y="38"
+                  />
+                  <rect
+                    fill="#13192e"
+                    height="15"
+                    width="14"
+                    x="29"
+                    y="37"
+                  />
+                  <rect
+                    fill="#ffd15c"
+                    height="2"
+                    width="2"
+                    x="32"
+                    y="40"
+                  />
+                  <rect
+                    fill="#ffd15c"
+                    height="2"
+                    width="2"
+                    x="37"
+                    y="42"
+                  />
+                  <rect
+                    fill="#32394f"
+                    height="40"
+                    width="2"
+                    x="26"
+                    y="12"
+                  />
+                  <rect
+                    fill="#32394f"
+                    height="2"
+                    width="34"
+                    x="10"
+                    y="31"
+                  />
+                  <rect
+                    fill="#4a5370"
+                    height="3"
+                    width="42"
+                    x="6"
+                    y="53"
+                  />
+                  <rect
+                    fill="#7a4e2d"
+                    height="3"
+                    width="46"
+                    x="54"
+                    y="22"
+                  />
+                  <rect
+                    fill="#4d301a"
+                    height="1"
+                    width="46"
+                    x="54"
+                    y="24"
+                  />
+                  <rect
+                    fill="#3880ff"
+                    height="8"
+                    width="4"
+                    x="57"
+                    y="14"
+                  />
+                  <rect
+                    fill="#eb445a"
+                    height="7"
+                    width="4"
+                    x="61"
+                    y="15"
+                  />
+                  <rect
+                    fill="#ffc409"
+                    height="9"
+                    width="5"
+                    x="65"
+                    y="13"
+                  />
+                  <rect
+                    fill="#ffc409"
+                    height="6"
+                    width="6"
+                    x="75"
+                    y="16"
+                  />
+                  <rect
+                    fill="#ffca22"
+                    height="2"
+                    width="4"
+                    x="76"
+                    y="14"
+                  />
+                  <rect
+                    fill="#c86432"
+                    height="4"
+                    width="6"
+                    x="88"
+                    y="18"
+                  />
+                  <rect
+                    fill="#2dd36f"
+                    height="4"
+                    width="4"
+                    x="89"
+                    y="14"
+                  />
+                  <rect
+                    fill="#28ba62"
+                    height="3"
+                    width="2"
+                    x="87"
+                    y="15"
+                  />
+                  <rect
+                    fill="#28ba62"
+                    height="3"
+                    width="2"
+                    x="93"
+                    y="15"
+                  />
+                  <rect
+                    fill="#1e222e"
+                    height="70"
+                    width="38"
+                    x="114"
+                    y="12"
+                  />
+                  <rect
+                    fill="#10131a"
+                    height="66"
+                    width="34"
+                    x="116"
+                    y="14"
+                  />
+                  <rect
+                    fill="#3880ff"
+                    height="2"
+                    width="12"
+                    x="118"
+                    y="16"
+                  />
+                  <rect
+                    fill="#2dd36f"
+                    height="2"
+                    width="4"
+                    x="142"
+                    y="16"
+                  />
+                  <g>
+                    <rect
+                      fill="#232838"
+                      height="7"
+                      width="30"
+                      x="118"
+                      y="22"
+                    />
+                    <rect
+                      fill="#121521"
+                      height="3"
+                      width="14"
+                      x="120"
+                      y="24"
+                    />
+                    <rect
+                      fill="#1b2b22"
+                      height="2"
+                      width="2"
+                      x="138"
+                      y="24"
+                    />
+                    <rect
+                      fill="#ffc409"
+                      height="2"
+                      width="2"
+                      x="143"
+                      y="24"
+                    />
+                  </g>
+                  <g>
+                    <rect
+                      fill="#232838"
+                      height="7"
+                      width="30"
+                      x="118"
+                      y="32"
+                    />
+                    <rect
+                      fill="#121521"
+                      height="3"
+                      width="14"
+                      x="120"
+                      y="34"
+                    />
+                    <rect
+                      fill="#2dd36f"
+                      height="2"
+                      width="2"
+                      x="138"
+                      y="34"
+                    />
+                    <rect
+                      fill="#3a3014"
+                      height="2"
+                      width="2"
+                      x="143"
+                      y="34"
+                    />
+                  </g>
+                  <g>
+                    <rect
+                      fill="#232838"
+                      height="7"
+                      width="30"
+                      x="118"
+                      y="42"
+                    />
+                    <rect
+                      fill="#121521"
+                      height="3"
+                      width="14"
+                      x="120"
+                      y="44"
+                    />
+                    <rect
+                      fill="#00e1ff"
+                      height="2"
+                      width="2"
+                      x="138"
+                      y="44"
+                    />
+                    <rect
+                      fill="#ffc409"
+                      height="2"
+                      width="2"
+                      x="143"
+                      y="44"
+                    />
+                  </g>
+                  <g>
+                    <rect
+                      fill="#232838"
+                      height="7"
+                      width="30"
+                      x="118"
+                      y="52"
+                    />
+                    <rect
+                      fill="#121521"
+                      height="3"
+                      width="14"
+                      x="120"
+                      y="54"
+                    />
+                    <rect
+                      fill="#1b2b22"
+                      height="2"
+                      width="2"
+                      x="138"
+                      y="54"
+                    />
+                    <rect
+                      fill="#3a3014"
+                      height="2"
+                      width="2"
+                      x="143"
+                      y="54"
+                    />
+                  </g>
+                  <g>
+                    <rect
+                      fill="#232838"
+                      height="7"
+                      width="30"
+                      x="118"
+                      y="62"
+                    />
+                    <rect
+                      fill="#121521"
+                      height="3"
+                      width="14"
+                      x="120"
+                      y="64"
+                    />
+                    <rect
+                      fill="#00e1ff"
+                      height="2"
+                      width="2"
+                      x="138"
+                      y="64"
+                    />
+                    <rect
+                      fill="#ffc409"
+                      height="2"
+                      width="2"
+                      x="143"
+                      y="64"
+                    />
+                  </g>
+                  <rect
+                    fill="#181c26"
+                    height="4"
+                    width="30"
+                    x="118"
+                    y="72"
+                  />
+                  <rect
+                    fill="#00e1ff"
+                    height="2"
+                    width="10"
+                    x="119"
+                    y="73"
+                  />
+                  <rect
+                    fill="#232634"
+                    height="38"
+                    width="34"
+                    x="61"
+                    y="36"
+                  />
+                  <rect
+                    fill="#AA954F"
+                    height="4"
+                    width="30"
+                    x="63"
+                    y="34"
+                  />
+                  <rect
+                    fill="#191b26"
+                    height="34"
+                    width="30"
+                    x="63"
+                    y="38"
+                  />
+                  <rect
+                    fill="#d4d7dd"
+                    height="17"
+                    width="32"
+                    x="62"
+                    y="57"
+                  />
+                  <rect
+                    fill="#b4b9c4"
+                    height="17"
+                    width="4"
+                    x="62"
+                    y="57"
+                  />
+                  <rect
+                    fill="#b4b9c4"
+                    height="17"
+                    width="4"
+                    x="90"
+                    y="57"
+                  />
+                  <rect
+                    fill="#dfa982"
+                    height="5"
+                    width="12"
+                    x="72"
+                    y="54"
+                  />
+                  <rect
+                    fill="#9da3b0"
+                    height="2"
+                    width="14"
+                    x="71"
+                    y="57"
+                  />
+                  <rect
+                    fill="#dfa982"
+                    height="5"
+                    width="2"
+                    x="64"
+                    y="41"
+                  />
+                  <rect
+                    fill="#dfa982"
+                    height="5"
+                    width="2"
+                    x="90"
+                    y="41"
+                  />
+                  <rect
+                    fill="#f2c29b"
+                    height="23"
+                    width="24"
+                    x="66"
+                    y="32"
+                  />
+                  <rect
+                    fill="#e6b38a"
+                    height="7"
+                    width="24"
+                    x="66"
+                    y="48"
+                  />
+                  <rect
+                    fill="#dfa982"
+                    height="2"
+                    width="20"
+                    x="68"
+                    y="54"
+                  />
+                  <rect
+                    fill="#171720"
+                    height="6"
+                    width="24"
+                    x="66"
+                    y="28"
+                  />
+                  <rect
+                    fill="#171720"
+                    height="3"
+                    width="20"
+                    x="68"
+                    y="26"
+                  />
+                  <rect
+                    fill="#2c2d3d"
+                    height="2"
+                    width="4"
+                    x="70"
+                    y="27"
+                  />
+                  <rect
+                    fill="#2c2d3d"
+                    height="2"
+                    width="5"
+                    x="77"
+                    y="27"
+                  />
+                  <rect
+                    fill="#2c2d3d"
+                    height="2"
+                    width="3"
+                    x="84"
+                    y="28"
+                  />
+                  <rect
+                    fill="#171720"
+                    height="9"
+                    width="2"
+                    x="65"
+                    y="31"
+                  />
+                  <rect
+                    fill="#171720"
+                    height="9"
+                    width="2"
+                    x="89"
+                    y="31"
+                  />
+                  <rect
+                    fill="#171720"
+                    height="1"
+                    width="3"
+                    x="71"
+                    y="34"
+                  />
+                  <rect
+                    fill="#171720"
+                    height="1"
+                    width="4"
+                    x="81"
+                    y="34"
+                  />
+                  <rect
+                    fill="#1c1c26"
+                    height="1"
+                    width="6"
+                    x="69"
+                    y="38"
+                  />
+                  <rect
+                    fill="#1c1c26"
+                    height="1"
+                    width="6"
+                    x="81"
+                    y="38"
+                  />
+                  <rect
+                    fill="#171720"
+                    height="1"
+                    width="4"
+                    x="70"
+                    y="42"
+                  />
+                  <rect
+                    fill="#171720"
+                    height="1"
+                    width="4"
+                    x="82"
+                    y="42"
+                  />
+                  <rect
+                    fill="#d9a177"
+                    height="4"
+                    width="2"
+                    x="77"
+                    y="43"
+                  />
+                  <rect
+                    fill="#9e4242"
+                    height="3"
+                    width="12"
+                    x="72"
+                    y="49"
+                  />
+                  <rect
+                    fill="#ffffff"
+                    height="2"
+                    width="10"
+                    x="73"
+                    y="49"
+                  />
+                  <rect
+                    fill="#c97a63"
+                    height="1"
+                    width="1"
+                    x="71"
+                    y="48"
+                  />
+                  <rect
+                    fill="#c97a63"
+                    height="1"
+                    width="1"
+                    x="84"
+                    y="48"
+                  />
+                  <rect
+                    fill="#f2c29b"
+                    height="5"
+                    width="6"
+                    x="67"
+                    y="68"
+                  />
+                  <rect
+                    fill="#f2c29b"
+                    height="5"
+                    width="6"
+                    x="83"
+                    y="70"
+                  />
+                  <rect
+                    fill="#7c4f2b"
+                    height="6"
+                    width="148"
+                    x="6"
+                    y="74"
+                  />
+                  <rect
+                    fill="#54341b"
+                    height="4"
+                    width="148"
+                    x="6"
+                    y="80"
+                  />
+                  <rect
+                    fill="#362010"
+                    height="28"
+                    width="6"
+                    x="14"
+                    y="84"
+                  />
+                  <rect
+                    fill="#362010"
+                    height="28"
+                    width="6"
+                    x="140"
+                    y="84"
+                  />
+                  <rect
+                    fill="#ffc409"
+                    height="5"
+                    width="6"
+                    x="13"
+                    y="69"
+                  />
+                  <rect
+                    fill="#ffc409"
+                    height="3"
+                    width="4"
+                    x="15"
+                    y="66"
+                  />
+                  <rect
+                    fill="#ff6b00"
+                    height="1"
+                    width="2"
+                    x="18"
+                    y="67"
+                  />
+                  <rect
+                    fill="#171720"
+                    height="1"
+                    width="1"
+                    x="17"
+                    y="66"
+                  />
+                  <rect
+                    fill="#282d3e"
+                    height="21"
+                    width="32"
+                    x="24"
+                    y="50"
+                  />
+                  <rect
+                    fill="#0b101d"
+                    height="17"
+                    width="28"
+                    x="26"
+                    y="52"
+                  />
+                  <rect
+                    fill="#3a4158"
+                    height="3"
+                    width="6"
+                    x="37"
+                    y="71"
+                  />
+                  <rect
+                    fill="#4f5875"
+                    height="1"
+                    width="14"
+                    x="33"
+                    y="73"
+                  />
+                  <rect
+                    fill="#ff6b9d"
+                    height="1"
+                    width="10"
+                    x="28"
+                    y="54"
+                  />
+                  <rect
+                    fill="#00e1ff"
+                    height="1"
+                    width="16"
+                    x="30"
+                    y="57"
+                  />
+                  <rect
+                    fill="#2dd36f"
+                    height="1"
+                    width="12"
+                    x="30"
+                    y="60"
+                  />
+                  <rect
+                    fill="#ffc409"
+                    height="1"
+                    width="18"
+                    x="28"
+                    y="63"
+                  />
+                  <rect
+                    fill="#2b3042"
+                    height="2"
+                    width="26"
+                    x="65"
+                    y="72"
+                  />
+                  <rect
+                    fill="#00e1ff"
+                    height="1"
+                    width="24"
+                    x="66"
+                    y="74"
+                  />
+                  <rect
+                    fill="#282d3e"
+                    height="18"
+                    width="26"
+                    x="98"
+                    y="53"
+                  />
+                  <rect
+                    fill="#090d16"
+                    height="14"
+                    width="22"
+                    x="100"
+                    y="55"
+                  />
+                  <rect
+                    fill="#3a4158"
+                    height="3"
+                    width="6"
+                    x="108"
+                    y="71"
+                  />
+                  <rect
+                    fill="#2dd36f"
+                    height="1"
+                    width="12"
+                    x="102"
+                    y="58"
+                  />
+                  <rect
+                    fill="#3880ff"
+                    height="1"
+                    width="16"
+                    x="102"
+                    y="61"
+                  />
+                  <rect
+                    fill="#2dd36f"
+                    height="2"
+                    width="6"
+                    x="102"
+                    y="64"
+                  />
+                  <rect
+                    fill="#eb445a"
+                    height="7"
+                    width="6"
+                    x="130"
+                    y="67"
+                  />
+                  <rect
+                    fill="#ffffff"
+                    height="2"
+                    width="4"
+                    x="131"
+                    y="69"
+                  />
+                  <rect
+                    fill="#eb445a"
+                    height="4"
+                    width="2"
+                    x="136"
+                    y="68"
+                  />
+                  <rect
+                    fill="#cbd5e1"
+                    height="2"
+                    width="1"
+                    x="132"
+                    y="63"
+                  />
+                  <rect
+                    fill="#cbd5e1"
+                    height="2"
+                    width="1"
+                    x="134"
+                    y="61"
+                  />
+                  <rect
+                    fill="#00e1ff"
+                    height="1"
+                    width="3"
+                    x="58"
+                    y="44"
+                  />
+                  <rect
+                    fill="#ffc409"
+                    height="2"
+                    width="2"
+                    x="96"
+                    y="42"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <form
+            autocomplete="off"
+            class="col-span-1 m-0 flex w-full min-w-0 flex-col gap-5"
+            novalidate=""
+          >
+            <div
+              class="MuiBox-root css-0"
+            >
+              <p
+                class="MuiTypography-root MuiTypography-body2 css-w1k696-MuiTypography-root"
+              >
+                Gostaria de entrar em contato comigo?
+              </p>
+              <div
+                class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4 MuiBox-root css-0"
+              >
+                <div
+                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-hme48t-MuiFormControl-root-MuiTextField-root"
+                >
+                  <label
+                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-filled MuiFormLabel-colorPrimary Mui-required MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-filled css-ksl3ul-MuiFormLabel-root-MuiInputLabel-root"
+                    data-shrink="false"
+                    for="nome"
+                    id="nome-label"
+                  >
+                    Seu Nome
+                    <span
+                      aria-hidden="true"
+                      class="MuiFormLabel-asterisk MuiInputLabel-asterisk css-mzcsug-MuiFormLabel-asterisk"
+                    >
+                       
+                      *
+                    </span>
+                  </label>
+                  <div
+                    class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-6ipr6v-MuiInputBase-root-MuiFilledInput-root"
+                  >
+                    <input
+                      aria-invalid="false"
+                      class="MuiInputBase-input MuiFilledInput-input css-pz8349-MuiInputBase-input-MuiFilledInput-input"
+                      id="nome"
+                      required=""
+                      type="text"
+                      value=""
+                    />
+                  </div>
+                </div>
+                <div
+                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-hme48t-MuiFormControl-root-MuiTextField-root"
+                >
+                  <label
+                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-filled MuiFormLabel-colorPrimary Mui-required MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-filled css-ksl3ul-MuiFormLabel-root-MuiInputLabel-root"
+                    data-shrink="false"
+                    for="email"
+                    id="email-label"
+                  >
+                    Seu Email
+                    <span
+                      aria-hidden="true"
+                      class="MuiFormLabel-asterisk MuiInputLabel-asterisk css-mzcsug-MuiFormLabel-asterisk"
+                    >
+                       
+                      *
+                    </span>
+                  </label>
+                  <div
+                    class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-6ipr6v-MuiInputBase-root-MuiFilledInput-root"
+                  >
+                    <input
+                      aria-invalid="false"
+                      class="MuiInputBase-input MuiFilledInput-input css-pz8349-MuiInputBase-input-MuiFilledInput-input"
+                      id="email"
+                      required=""
+                      type="email"
+                      value=""
+                    />
+                  </div>
+                </div>
+              </div>
+              <div
+                class="grid grid-cols-1 gap-2 mb-2 MuiBox-root css-0"
+              >
+                <div
+                  class="MuiFormControl-root MuiTextField-root css-1b653s-MuiFormControl-root-MuiTextField-root"
+                >
+                  <label
+                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-filled MuiFormLabel-colorPrimary Mui-required MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-filled css-ksl3ul-MuiFormLabel-root-MuiInputLabel-root"
+                    data-shrink="false"
+                    for="mensagem"
+                    id="mensagem-label"
+                  >
+                    Mensagem
+                    <span
+                      aria-hidden="true"
+                      class="MuiFormLabel-asterisk MuiInputLabel-asterisk css-mzcsug-MuiFormLabel-asterisk"
+                    >
+                       
+                      *
+                    </span>
+                  </label>
+                  <div
+                    class="MuiInputBase-root MuiFilledInput-root MuiFilledInput-underline MuiFilledInput-multiline MuiInputBase-colorPrimary MuiInputBase-formControl MuiInputBase-multiline css-qonvoy-MuiInputBase-root-MuiFilledInput-root"
+                  >
+                    <textarea
+                      aria-invalid="false"
+                      class="MuiInputBase-input MuiFilledInput-input css-1cnnmui-MuiInputBase-input-MuiFilledInput-input"
+                      id="mensagem"
+                      required=""
+                      rows="8"
+                      style="height: 0px; overflow: hidden;"
+                    />
+                    <textarea
+                      aria-hidden="true"
+                      class="MuiInputBase-input MuiFilledInput-input css-1cnnmui-MuiInputBase-input-MuiFilledInput-input"
+                      readonly=""
+                      style="visibility: hidden; position: absolute; overflow: hidden; height: 0px; top: 0px; left: 0px; transform: translateZ(0); padding-top: 0px; padding-bottom: 0px; width: 100%;"
+                      tabindex="-1"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="MuiBox-root css-k008qs"
+            >
+              <button
+                class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorPrimary css-lwyina-MuiButtonBase-root-MuiButton-root"
+                tabindex="0"
+                type="submit"
+              >
+                <span
+                  class="MuiButton-icon MuiButton-startIcon css-1lxyhll-MuiButton-startIcon"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1umw9bq-MuiSvgIcon-root"
+                    data-testid="SendIcon"
+                    focusable="false"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2z"
+                    />
+                  </svg>
+                </span>
+                Envie-me uma mensagem
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
   </article>
+  <footer
+    class="MuiBox-root css-1gbhitr"
+    id="footer-menu"
+  >
+    <div
+      class="MuiContainer-root MuiContainer-maxWidthLg css-90km3q-MuiContainer-root"
+    >
+      <div
+        class="grid grid-cols-1 md:grid-cols-12 gap-8 MuiBox-root css-0"
+      >
+        <div
+          class="md:col-span-4 flex flex-col justify-between MuiBox-root css-0"
+        >
+          <div
+            class="MuiBox-root css-0"
+          >
+            <div
+              class="MuiBox-root css-1mcpx4n"
+            >
+              <a
+                class="MuiTypography-root MuiTypography-body1 menu-header-logo css-1lr89bq-MuiTypography-root"
+                href="/"
+              >
+                <img
+                  alt="Icon from website"
+                  class="inline-block"
+                  data-nimg="1"
+                  decoding="async"
+                  height="33"
+                  loading="lazy"
+                  src="/_next/image?url=%2Fimages%2Flogo%2Flogo.png&w=128&q=75"
+                  srcset="/_next/image?url=%2Fimages%2Flogo%2Flogo.png&w=64&q=75 1x, /_next/image?url=%2Fimages%2Flogo%2Flogo.png&w=128&q=75 2x"
+                  style="color: transparent;"
+                  width="54"
+                />
+                <div
+                  class="MuiBox-root css-13b65n"
+                >
+                  <img
+                    alt="MarcoSilva"
+                    class="inline-block"
+                    data-nimg="1"
+                    decoding="async"
+                    height="14"
+                    loading="lazy"
+                    src="/_next/image?url=%2Fimages%2Flogo%2FMarcoSilva.png&w=256&q=75"
+                    srcset="/_next/image?url=%2Fimages%2Flogo%2FMarcoSilva.png&w=128&q=75 1x, /_next/image?url=%2Fimages%2Flogo%2FMarcoSilva.png&w=256&q=75 2x"
+                    style="color: transparent;"
+                    width="110"
+                  />
+                  <img
+                    alt="globe"
+                    class="menu-globe inline-block"
+                    data-nimg="1"
+                    decoding="async"
+                    height="14"
+                    loading="lazy"
+                    src="/_next/image?url=%2Fimages%2Flogo%2Fglobo-language-pink.png&w=32&q=75"
+                    srcset="/_next/image?url=%2Fimages%2Flogo%2Fglobo-language-pink.png&w=32&q=75 1x"
+                    style="color: transparent;"
+                    width="14"
+                  />
+                  <img
+                    alt="DEV"
+                    class="inline-block"
+                    data-nimg="1"
+                    decoding="async"
+                    height="14"
+                    loading="lazy"
+                    src="/_next/image?url=%2Fimages%2Flogo%2FDEV.png&w=96&q=75"
+                    srcset="/_next/image?url=%2Fimages%2Flogo%2FDEV.png&w=48&q=75 1x, /_next/image?url=%2Fimages%2Flogo%2FDEV.png&w=96&q=75 2x"
+                    style="color: transparent;"
+                    width="34"
+                  />
+                </div>
+              </a>
+            </div>
+            <p
+              class="MuiTypography-root MuiTypography-body2 css-1l7ahgl-MuiTypography-root"
+            >
+              Desenvolvedor Fullstack com foco em arquitetura Java, microsserviços, infraestrutura Cloud e automação DevOps.
+            </p>
+          </div>
+          <div
+            class="MuiBox-root css-j0ozid"
+          >
+            <a
+              class="MuiBox-root css-1f4zqq6"
+              href="https://github.com/marcoshssilva"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <svg
+                aria-hidden="true"
+                class="MuiSvgIcon-root MuiSvgIcon-fontSizeSmall css-120dh41-MuiSvgIcon-root"
+                data-testid="GitHubIcon"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12 1.27a11 11 0 00-3.48 21.46c.55.09.73-.28.73-.55v-1.84c-3.03.64-3.67-1.46-3.67-1.46-.55-1.29-1.28-1.65-1.28-1.65-.92-.65.1-.65.1-.65 1.1 0 1.73 1.1 1.73 1.1.92 1.65 2.57 1.2 3.21.92a2 2 0 01.64-1.47c-2.47-.27-5.04-1.19-5.04-5.5 0-1.1.46-2.1 1.2-2.84a3.76 3.76 0 010-2.93s.91-.28 3.11 1.1c1.8-.49 3.7-.49 5.5 0 2.1-1.38 3.02-1.1 3.02-1.1a3.76 3.76 0 010 2.93c.83.74 1.2 1.74 1.2 2.94 0 4.21-2.57 5.13-5.04 5.4.45.37.82.92.82 2.02v3.03c0 .27.1.64.73.55A11 11 0 0012 1.27"
+                />
+              </svg>
+              GitHub
+            </a>
+            <a
+              class="MuiBox-root css-1jxl79f"
+              href="https://www.linkedin.com/in/marcos-henrique-santana/"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <svg
+                aria-hidden="true"
+                class="MuiSvgIcon-root MuiSvgIcon-fontSizeSmall css-120dh41-MuiSvgIcon-root"
+                data-testid="LinkedInIcon"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"
+                />
+              </svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+        <nav
+          aria-label="Menu de navegação do rodapé"
+          class="md:col-span-2 MuiBox-root css-0"
+        >
+          <h6
+            class="MuiTypography-root MuiTypography-subtitle2 css-1l3lhq2-MuiTypography-root"
+          >
+            Navegação
+          </h6>
+          <ul
+            class="MuiBox-root css-15kg31j"
+          >
+            <li
+              class="MuiBox-root css-0"
+            >
+              <a
+                class="MuiBox-root css-8muwdx"
+                href="/#header-hello"
+              >
+                Ínicio
+              </a>
+            </li>
+            <li
+              class="MuiBox-root css-0"
+            >
+              <a
+                class="MuiBox-root css-8muwdx"
+                href="/#section-projects"
+              >
+                Projetos
+              </a>
+            </li>
+            <li
+              class="MuiBox-root css-0"
+            >
+              <a
+                class="MuiBox-root css-8muwdx"
+                href="/#section-aboutme"
+              >
+                Sobre Mim
+              </a>
+            </li>
+            <li
+              class="MuiBox-root css-0"
+            >
+              <a
+                class="MuiBox-root css-8muwdx"
+                href="/#section-contact-me"
+              >
+                Fale Comigo
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <div
+          class="md:col-span-3 MuiBox-root css-0"
+        >
+          <h6
+            class="MuiTypography-root MuiTypography-subtitle2 css-1l3lhq2-MuiTypography-root"
+          >
+            Repositórios GitHub
+          </h6>
+          <ul
+            class="MuiBox-root css-15kg31j"
+          >
+            <li
+              class="MuiBox-root css-0"
+            >
+              <a
+                class="MuiBox-root css-els6d2"
+                href="https://github.com/marcoshssilva/MHPasswordManager"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-15bkhh0-MuiSvgIcon-root"
+                  data-testid="GitHubIcon"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 1.27a11 11 0 00-3.48 21.46c.55.09.73-.28.73-.55v-1.84c-3.03.64-3.67-1.46-3.67-1.46-.55-1.29-1.28-1.65-1.28-1.65-.92-.65.1-.65.1-.65 1.1 0 1.73 1.1 1.73 1.1.92 1.65 2.57 1.2 3.21.92a2 2 0 01.64-1.47c-2.47-.27-5.04-1.19-5.04-5.5 0-1.1.46-2.1 1.2-2.84a3.76 3.76 0 010-2.93s.91-.28 3.11 1.1c1.8-.49 3.7-.49 5.5 0 2.1-1.38 3.02-1.1 3.02-1.1a3.76 3.76 0 010 2.93c.83.74 1.2 1.74 1.2 2.94 0 4.21-2.57 5.13-5.04 5.4.45.37.82.92.82 2.02v3.03c0 .27.1.64.73.55A11 11 0 0012 1.27"
+                  />
+                </svg>
+                <span>
+                  MHPasswordManager
+                </span>
+                <svg
+                  aria-hidden="true"
+                  class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1s27u6l-MuiSvgIcon-root"
+                  data-testid="CallMadeOutlinedIcon"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li
+              class="MuiBox-root css-0"
+            >
+              <a
+                class="MuiBox-root css-els6d2"
+                href="https://github.com/marcoshssilva/client-ai"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-15bkhh0-MuiSvgIcon-root"
+                  data-testid="GitHubIcon"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 1.27a11 11 0 00-3.48 21.46c.55.09.73-.28.73-.55v-1.84c-3.03.64-3.67-1.46-3.67-1.46-.55-1.29-1.28-1.65-1.28-1.65-.92-.65.1-.65.1-.65 1.1 0 1.73 1.1 1.73 1.1.92 1.65 2.57 1.2 3.21.92a2 2 0 01.64-1.47c-2.47-.27-5.04-1.19-5.04-5.5 0-1.1.46-2.1 1.2-2.84a3.76 3.76 0 010-2.93s.91-.28 3.11 1.1c1.8-.49 3.7-.49 5.5 0 2.1-1.38 3.02-1.1 3.02-1.1a3.76 3.76 0 010 2.93c.83.74 1.2 1.74 1.2 2.94 0 4.21-2.57 5.13-5.04 5.4.45.37.82.92.82 2.02v3.03c0 .27.1.64.73.55A11 11 0 0012 1.27"
+                  />
+                </svg>
+                <span>
+                  Azure Client-AI
+                </span>
+                <svg
+                  aria-hidden="true"
+                  class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1s27u6l-MuiSvgIcon-root"
+                  data-testid="CallMadeOutlinedIcon"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li
+              class="MuiBox-root css-0"
+            >
+              <a
+                class="MuiBox-root css-els6d2"
+                href="https://github.com/marcoshssilva/app-registranotas-react-native"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-15bkhh0-MuiSvgIcon-root"
+                  data-testid="GitHubIcon"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 1.27a11 11 0 00-3.48 21.46c.55.09.73-.28.73-.55v-1.84c-3.03.64-3.67-1.46-3.67-1.46-.55-1.29-1.28-1.65-1.28-1.65-.92-.65.1-.65.1-.65 1.1 0 1.73 1.1 1.73 1.1.92 1.65 2.57 1.2 3.21.92a2 2 0 01.64-1.47c-2.47-.27-5.04-1.19-5.04-5.5 0-1.1.46-2.1 1.2-2.84a3.76 3.76 0 010-2.93s.91-.28 3.11 1.1c1.8-.49 3.7-.49 5.5 0 2.1-1.38 3.02-1.1 3.02-1.1a3.76 3.76 0 010 2.93c.83.74 1.2 1.74 1.2 2.94 0 4.21-2.57 5.13-5.04 5.4.45.37.82.92.82 2.02v3.03c0 .27.1.64.73.55A11 11 0 0012 1.27"
+                  />
+                </svg>
+                <span>
+                  AppRegistra Notas
+                </span>
+                <svg
+                  aria-hidden="true"
+                  class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1s27u6l-MuiSvgIcon-root"
+                  data-testid="CallMadeOutlinedIcon"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li
+              class="MuiBox-root css-0"
+            >
+              <a
+                class="MuiBox-root css-els6d2"
+                href="https://github.com/marcoshssilva/global-library"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-15bkhh0-MuiSvgIcon-root"
+                  data-testid="GitHubIcon"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 1.27a11 11 0 00-3.48 21.46c.55.09.73-.28.73-.55v-1.84c-3.03.64-3.67-1.46-3.67-1.46-.55-1.29-1.28-1.65-1.28-1.65-.92-.65.1-.65.1-.65 1.1 0 1.73 1.1 1.73 1.1.92 1.65 2.57 1.2 3.21.92a2 2 0 01.64-1.47c-2.47-.27-5.04-1.19-5.04-5.5 0-1.1.46-2.1 1.2-2.84a3.76 3.76 0 010-2.93s.91-.28 3.11 1.1c1.8-.49 3.7-.49 5.5 0 2.1-1.38 3.02-1.1 3.02-1.1a3.76 3.76 0 010 2.93c.83.74 1.2 1.74 1.2 2.94 0 4.21-2.57 5.13-5.04 5.4.45.37.82.92.82 2.02v3.03c0 .27.1.64.73.55A11 11 0 0012 1.27"
+                  />
+                </svg>
+                <span>
+                  Global-Library
+                </span>
+                <svg
+                  aria-hidden="true"
+                  class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1s27u6l-MuiSvgIcon-root"
+                  data-testid="CallMadeOutlinedIcon"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li
+              class="MuiBox-root css-0"
+            >
+              <a
+                class="MuiBox-root css-els6d2"
+                href="https://github.com/marcoshssilva/nexus3-kubernetes"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-15bkhh0-MuiSvgIcon-root"
+                  data-testid="GitHubIcon"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 1.27a11 11 0 00-3.48 21.46c.55.09.73-.28.73-.55v-1.84c-3.03.64-3.67-1.46-3.67-1.46-.55-1.29-1.28-1.65-1.28-1.65-.92-.65.1-.65.1-.65 1.1 0 1.73 1.1 1.73 1.1.92 1.65 2.57 1.2 3.21.92a2 2 0 01.64-1.47c-2.47-.27-5.04-1.19-5.04-5.5 0-1.1.46-2.1 1.2-2.84a3.76 3.76 0 010-2.93s.91-.28 3.11 1.1c1.8-.49 3.7-.49 5.5 0 2.1-1.38 3.02-1.1 3.02-1.1a3.76 3.76 0 010 2.93c.83.74 1.2 1.74 1.2 2.94 0 4.21-2.57 5.13-5.04 5.4.45.37.82.92.82 2.02v3.03c0 .27.1.64.73.55A11 11 0 0012 1.27"
+                  />
+                </svg>
+                <span>
+                  Nexus3 Helm
+                </span>
+                <svg
+                  aria-hidden="true"
+                  class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1s27u6l-MuiSvgIcon-root"
+                  data-testid="CallMadeOutlinedIcon"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li
+              class="MuiBox-root css-0"
+            >
+              <a
+                class="MuiBox-root css-els6d2"
+                href="https://github.com/marcoshssilva/docker-jenkins-agent"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-15bkhh0-MuiSvgIcon-root"
+                  data-testid="GitHubIcon"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 1.27a11 11 0 00-3.48 21.46c.55.09.73-.28.73-.55v-1.84c-3.03.64-3.67-1.46-3.67-1.46-.55-1.29-1.28-1.65-1.28-1.65-.92-.65.1-.65.1-.65 1.1 0 1.73 1.1 1.73 1.1.92 1.65 2.57 1.2 3.21.92a2 2 0 01.64-1.47c-2.47-.27-5.04-1.19-5.04-5.5 0-1.1.46-2.1 1.2-2.84a3.76 3.76 0 010-2.93s.91-.28 3.11 1.1c1.8-.49 3.7-.49 5.5 0 2.1-1.38 3.02-1.1 3.02-1.1a3.76 3.76 0 010 2.93c.83.74 1.2 1.74 1.2 2.94 0 4.21-2.57 5.13-5.04 5.4.45.37.82.92.82 2.02v3.03c0 .27.1.64.73.55A11 11 0 0012 1.27"
+                  />
+                </svg>
+                <span>
+                  Docker Jenkins Agent
+                </span>
+                <svg
+                  aria-hidden="true"
+                  class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1s27u6l-MuiSvgIcon-root"
+                  data-testid="CallMadeOutlinedIcon"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"
+                  />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div
+          class="md:col-span-3 MuiBox-root css-0"
+        >
+          <h6
+            class="MuiTypography-root MuiTypography-subtitle2 css-1l3lhq2-MuiTypography-root"
+          >
+            Controle dos Dados
+          </h6>
+          <ul
+            class="MuiBox-root css-15kg31j"
+          >
+            <li
+              class="MuiBox-root css-0"
+            >
+              <a
+                class="MuiBox-root css-8muwdx"
+                href="#terms-of-service"
+              >
+                Termos de Serviço
+              </a>
+            </li>
+            <li
+              class="MuiBox-root css-0"
+            >
+              <a
+                class="MuiBox-root css-8muwdx"
+                href="#privacy-policy"
+              >
+                Política de Privacidade
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <hr
+        class="MuiDivider-root MuiDivider-fullWidth css-hpiwq6-MuiDivider-root"
+      />
+      <div
+        class="MuiBox-root css-nltmvj"
+      >
+        <span
+          class="MuiTypography-root MuiTypography-caption css-17ldu33-MuiTypography-root"
+        >
+          © Marcos Henrique // marcosilva.dev — Todos os direitos reservados.
+        </span>
+        <span
+          class="MuiTypography-root MuiTypography-caption css-1mtzaeh-MuiTypography-root"
+        >
+          Desenvolvido com Next.js, React & TypeScript
+        </span>
+      </div>
+    </div>
+  </footer>
 </div>
 `;

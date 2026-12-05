@@ -112,7 +112,7 @@ export default function SectionAboutme() {
                 sx={{ marginTop: '1.2rem', marginBottom: '1rem', marginX: '1rem', fontSize: '2.5rem' }}
                 variant='body1'
               >
-                6+ anos
+                8+ anos
               </Typography>
             </Box>
 
